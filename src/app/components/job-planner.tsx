@@ -226,8 +226,7 @@ export function JobPlanner() {
                             </ul>
                         </CardContent>
                     </Card>
-                </section>
-        )}
+                )}
             </div>
         )}
       </div>
